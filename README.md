@@ -57,7 +57,7 @@ npm run preview
 
 ## 部署到 GitHub Pages
 
-当前项目使用 `HashRouter`，并且 Vite `base` 设置为 `./`，因此适合部署到 GitHub Pages 的仓库子路径。
+当前项目使用 `HashRouter`，并且 Vite `base` 设置为 `./`。站点通过 GitHub Pages 发布，并绑定自定义域名 `k1ki.xyz`。
 
 常见流程：
 
