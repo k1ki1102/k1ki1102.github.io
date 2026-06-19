@@ -1,5 +1,6 @@
 import { HashRouter, Route, Routes } from 'react-router-dom';
 import { Layout } from './components/Layout';
+import { ScrollToTop } from './components/ScrollToTop';
 import { About } from './pages/About';
 import { Archive } from './pages/Archive';
 import { Blog } from './pages/Blog';
@@ -12,6 +13,7 @@ import { Projects } from './pages/Projects';
 export default function App() {
   return (
     <HashRouter>
+      <ScrollToTop />
       <Layout>
         <Routes>
           <Route path="/" element={<Home />} />
